@@ -1,0 +1,64 @@
+nav{
+    background-color: black;
+    color:white;
+    padding:10px;
+}
+*{
+    padding:0;
+    margin:0;
+}
+li,h1,ul{
+    display: inline;
+}
+
+ul{
+    margin-left:60%;
+}
+li{
+    color: grey;
+}
+li:hover{
+    color:aqua;
+}
+li{
+    cursor: pointer;
+}
+input{
+    width: 300px;
+    height: 50px;
+    margin-right:5px;
+}
+.searcher{
+    padding:50px;
+    text-align: center;
+}
+
+.box{
+    color: black;
+    border-width:2px;
+    border-style:solid;
+    display: inline-block;
+    width:300px;
+    padding: 5px;
+}
+.collection{
+    
+    text-align: center;
+    
+}
+.box:hover{
+    background-color: black;
+    color:skyblue;
+}
+.about{
+    margin-top: 5px;
+    padding:10px;
+}
+.contact{
+    padding: 5px;
+    background-color: black;
+    color: white;
+    margin-top: 10px;
+
+
+}
